@@ -1,4 +1,4 @@
-Welcome to the BSG wiki!
+Welcome to the BSG wiki! Please use the official documentation at http://bsg.readthedocs.io .
 
 # Installation
 
